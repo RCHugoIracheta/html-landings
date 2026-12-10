@@ -2,6 +2,8 @@
 
 Páginas estáticas en HTML puro (sin Node/Vite).
 
+**Repo:** https://github.com/RCHugoIracheta/html-landings
+
 ## Páginas
 
 | Archivo | Marca |
@@ -19,3 +21,5 @@ python3 -m http.server 4317 --bind 127.0.0.1
 
 - RC Supplies: `http://127.0.0.1:4317/`
 - MDF: `http://127.0.0.1:4317/mdf.html`
+
+Las imágenes se cargan desde URLs públicas (Pexels) para que las páginas funcionen al abrirlas desde GitHub.
